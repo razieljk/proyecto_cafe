@@ -1,0 +1,75 @@
+/*-------diseño login-------*/
+
+
+/* ── Tipografía y colores base ─────────────────────────── */
+body {
+  margin: 0;
+  height: 100vh;
+  font-family: "Georgia", serif !important;
+  color: #644734;
+}
+
+/* ── Botón principal (café) ────────────────────────────── */
+.btn {
+  font-family: "Georgia", serif !important;
+  background-color: #644734 !important;
+  color: #ffffff !important;
+  transition: background-color 0.3s ease, border-color 0.3s ease;
+}
+
+.btn:hover {
+  background-color: #4a3424 !important;
+  border-color: #4a3424 !important;
+  color: #ffffff !important;
+}
+
+/* ── Botones selector de método (recuperación) ─────────── */
+.metodo-btn.activo {
+  background-color: #6f4e37 !important;
+  border-color: #6f4e37 !important;
+  color: #fbf7f0 !important;
+}
+
+.metodo-btn.activo:hover {
+  background-color: #4a3424 !important;
+  border-color: #4a3424 !important;
+}
+
+/* ── Labels de formulario ──────────────────────────────── */
+.form-label {
+  font-family: "Georgia", serif !important;
+  color: #251b13;
+}
+
+/* ── Fondo rotativo ────────────────────────────────────── */
+.fondo-slider {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-size: cover;
+  background-position: center;
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 1.5s ease-in-out;
+}
+
+.fondo-slider.activo {
+  opacity: 1;
+}
+
+/* ── Card del formulario ───────────────────────────────── */
+.card {
+  background-color: rgba(255, 253, 250, 0.95) !important;
+  border: 1px solid #D8CBB8 !important;
+}
+
+/* ── Links ─────────────────────────────────────────────── */
+a {
+  color: #6f4e37;
+}
+
+a:hover {
+  color: #4a3424;
+}
